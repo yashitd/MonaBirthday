@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  /* Cherry Blossom — Cute, Playful, Feminine & Romantic Palette */
+  --color-blush: #FFF0F3;
+  --color-dusty-rose: #FFD6E0;
+  --color-mauve: #FF9EB5;
+  --color-deep-plum: #956B79;
+  --color-ivory: #FFFAFC;
+  --color-champagne: #E6B875;
+  --color-champagne-light: #F3D9AC;
+  --color-lavender: #FFE5EC;
+  --color-burgundy: #782D49;
+  --color-berry: #F05B85;
+  --color-berry-dark: #C83E68;
+  --color-border-pink: #F8D7E0;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-editorial: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Poppins", system-ui, sans-serif;
+  --font-hand: "Dancing Script", cursive;
+}
+
+:root {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FFF0F3;
+  color: #956B79;
+  font-family: "Poppins", system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Subtle cherry-blossom paper grain texture */
+.paper-grain {
+  background-image: radial-gradient(rgba(240, 91, 133, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Fine pink/gold hairline borders */
+.gold-border {
+  border-color: #F8D7E0;
+}
+
+/* Elegant custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF0F3;
+}
+::-webkit-scrollbar-thumb {
+  background: #FF9EB5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F05B85;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(3deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    #D6A15A 0%,
+    #E6B875 25%,
+    #F6DFB7 50%,
+    #E6B875 75%,
+    #D6A15A 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 6s linear infinite;
+}
